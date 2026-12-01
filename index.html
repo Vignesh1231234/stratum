@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="stratum-api-origin" content="https://stratum-market-vignesh.glazedvenus128.chatgpt.site">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110d14">
+  <meta name="description" content="STRATUM studio collection. Technical clothing for the everyday city.">
+  <title>STRATUM® | Built for the in-between</title>
+  <link rel="preload" href="./hero.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./experience.css">
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./experience.js"></script>
+</head>
+<body>
+  <a class="skip" href="#collection">Skip to collection</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Stratum home"><i aria-hidden="true"><b></b><b></b><b></b></i>STRATUM<sup>®</sup></a>
+    <nav aria-label="Main navigation"><a href="#descent">The descent</a><a href="#collection">Collection</a><a href="#studio">The studio</a></nav>
+    <div class="header-actions"><button id="sound" class="sound" type="button" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>Sound off</span></button>
+      <button id="search" class="search-button" aria-label="Search collection"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.3"/><path d="m16 16 5 5"/></svg></button>
+      <button id="bag" class="bag-button">Bag <span id="bag-count">0</span></button>
+    </div>
+  </header>
+  <div class="chapter-progress" aria-hidden="true"></div>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-art" src="./hero.webp" width="1600" height="900" alt="" fetchpriority="high">
+      <div class="hero-wash"></div>
+      <div class="hero-content">
+        <div class="overline"><span></span> SERIES 01 <em></em> CITY SYSTEMS</div>
+        <h1 id="hero-title">Built for the<br><strong>in-between.</strong></h1>
+        <p>Technical layers for the city in motion. From the first train to the last streetlight.</p>
+        <div class="hero-links"><a class="button primary" href="#descent">Enter the city</a><a class="button secondary" href="#collection">Shop the collection</a></div>
+      </div>
+      <div class="hero-footer"><span><i></i> STRATUM FIELD STUDIES</span><span>OUTERWEAR / FLEECE / JERSEY</span></div>
+    </section>
+    <section id="descent" class="sequence" aria-label="The descent">
+      <div class="scene">
+        <div class="scene-camera" aria-hidden="true">
+          <div class="scene-world">
+            <img class="tunnel" src="./tunnel.webp" alt="" loading="lazy" width="1600" height="900">
+            <div class="wire-floor"></div>
+            <div class="portal portal-near"></div><div class="portal portal-mid"></div><div class="portal portal-far"></div>
+          </div>
+        </div>
+        <div class="scene-shade" aria-hidden="true"></div>
+        <div class="scene-stages">
+          <article class="stage is-active" data-stage><div class="overline"><span></span> THE DESCENT</div><h2>The city<br>has a pulse.</h2><p>Scroll to move through the underground.</p></article>
+          <article class="stage" data-stage><div class="overline"><span></span> IN TRANSIT</div><h2>Follow<br>the signal.</h2><p>Through the underpass. Past the last platform.</p></article>
+          <article class="stage" data-stage><div class="overline"><span></span> CITY SYSTEMS</div><h2>Made<br>to move.</h2><p>Six layers for wherever the night takes you.</p></article>
+        </div>
+        <a class="scene-skip" href="#collection">Skip to collection</a>
+      </div>
+    </section>
+    <section id="collection" class="collection" aria-labelledby="collection-title">
+      <div class="section-heading"><div><div class="overline"><span></span> THE COLLECTION</div><h2 id="collection-title">The daily rotation.</h2></div><div class="rail-actions"><button id="prev" aria-label="Previous garment">‹</button><button id="next" aria-label="Next garment">›</button></div></div>
+      <div class="collection-tools"><div id="filters" class="filters" aria-label="Filter by garment category"></div><span id="rail-count" class="subtle"></span></div>
+      <div id="rail" class="rail" aria-label="Garment rail"></div>
+    </section>
+    <section class="editorial" data-depth aria-labelledby="night-title">
+      <figure class="editorial-visual"><img src="./night.webp" alt="Two models in technical streetwear in an underground station" loading="lazy" width="1600" height="900"><figcaption>Relay Overshirt / Thermal Hoodie</figcaption></figure>
+      <div class="editorial-copy"><div class="overline"><span></span> THE LOOKBOOK</div><h2 id="night-title">After<br><strong>last light.</strong></h2><p>A sharp overshirt and a generous fleece. Two silhouettes built for the same late train.</p><button type="button" class="button secondary" data-product="relay">View the Relay Overshirt</button></div>
+    </section>
+    <section class="materials" data-depth aria-labelledby="material-title">
+      <div class="materials-copy"><div class="overline"><span></span> MATERIAL STUDY</div><h2 id="material-title">The detail<br>is the difference.</h2><p>A closer look at the ripstop shell, the weave that gives it structure, and the hardware you reach for on the move.</p><button type="button" class="button secondary" data-product="vector">View the Vector Anorak</button></div>
+      <figure class="materials-visual"><img src="./macro.webp" alt="Close-up of technical ripstop, a diagonal zipper and water droplets" loading="lazy" width="1600" height="900"><figcaption>Graphite ripstop nylon</figcaption></figure>
+    </section>
+    <section id="studio" class="studio studio-finale" data-depth><div class="overline"><span></span> THE STRATUM STUDIO</div><h2>Utility with a<br><strong>human side.</strong></h2><p>Easy silhouettes. Tactile fabrics. Pieces made for the routes you make your own.</p><a class="button primary" href="#collection">Shop City Systems</a></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#">STRATUM<sup>®</sup></a><p>Demo storefront · USD · No payments collected</p></footer>
+  <dialog id="product" aria-labelledby="product-title"><section class="modal-body"></section></dialog>
+  <dialog id="search-dialog" aria-labelledby="search-title"><section class="modal-body search-panel"><header><h2 id="search-title">Search collection</h2><button class="close" data-close aria-label="Close search">×</button></header><label for="query" class="sr-only">Search garments</label><input id="query" type="search" placeholder="Search by name, color or material"><div id="search-results"></div></section></dialog>
+  <dialog id="bag-dialog" aria-labelledby="bag-title"><section class="modal-body bag-panel"></section></dialog>
+</body>
+</html>
+
