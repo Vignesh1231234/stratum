@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#110d14">
   <meta name="description" content="STRATUM studio collection. Technical clothing for the everyday city.">
   <title>STRATUM® | Built for the in-between</title>
-  <link rel="preload" href="./hero.webp" as="image" fetchpriority="high">
+  <link rel="preload" as="image" href="./waterfall.webp" imagesrcset="./waterfall.webp 1600w, ./waterfall-4k.webp 3840w" imagesizes="100vw" fetchpriority="high">
   <link rel="stylesheet" href="./style.css">
-  <link rel="stylesheet" href="./experience.css">
+  <link rel="stylesheet" href="./experience.css?v=falls">
   <script type="module" src="./app.js"></script>
   <script type="module" src="./experience.js"></script>
   <script type="module" src="./tunnel.js"></script>
@@ -25,8 +25,9 @@
   </header>
   <div class="chapter-progress" aria-hidden="true"></div>
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-art" src="./hero.webp" width="1600" height="900" alt="" fetchpriority="high">
+    <section class="hero waterfall-hero" aria-labelledby="hero-title">
+      <img class="hero-art" src="./waterfall.webp" srcset="./waterfall.webp 1600w, ./waterfall-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" fetchpriority="high">
+      <div class="waterfall-motion" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="hero-wash"></div>
       <div class="hero-content">
         <div class="overline"><span></span> SERIES 01 <em></em> CITY SYSTEMS</div>

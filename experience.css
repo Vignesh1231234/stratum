@@ -69,3 +69,15 @@
 .button:active,.rail-actions button:active,.bag-button:active{transform:scale(.965)}
 @media(max-width:640px){.sequence{height:265svh}.scene-camera{perspective-origin:61% 57%}.scene-shade{background:linear-gradient(90deg,#0e0911cd,#100a1350 56%,transparent),linear-gradient(0deg,#0e0911bc,transparent 50%)}}
 @media(prefers-reduced-motion:reduce){.sequence{height:auto}.scene-world{transform:none}.tunnel-fx,.click-burst{display:none}}
+.waterfall-hero .hero-art{object-position:67% 46%}
+.waterfall-hero .hero-wash{background:linear-gradient(90deg,#130d18fb 0%,#130d18df 25%,#150d1962 50%,transparent 75%),linear-gradient(0deg,#120b16dc,transparent 29%);z-index:-1}
+.waterfall-motion{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;mix-blend-mode:screen}
+.waterfall-motion i{position:absolute;display:block}
+.waterfall-motion i:nth-child(1),.waterfall-motion i:nth-child(2){inset:0 1% 6% 39%;background-repeat:repeat-y;background-size:100% 260px;mask-image:radial-gradient(ellipse 49% 75% at 64% 31%,#000 12%,#000b 41%,transparent 100%);animation:waterfall-stream 2.4s linear infinite}
+.waterfall-motion i:nth-child(1){opacity:.40;background-image:linear-gradient(180deg,transparent,#ffd5c33b 46%,#ff735127 56%,transparent 82%),repeating-linear-gradient(90deg,transparent 0 5px,#ff9d6e28 6px,transparent 8px 13px)}
+.waterfall-motion i:nth-child(2){inset:0 3% 12% 44%;opacity:.25;animation-duration:1.35s;background-size:100% 260px;background-image:repeating-linear-gradient(175deg,transparent 0 23px,#ffdabb45 53px,transparent 80px),repeating-linear-gradient(90deg,#ffc99914 0 1px,transparent 2px 8px)}
+.waterfall-motion i:nth-child(3){inset:65% -15% -13% 28%;opacity:.63;filter:blur(19px);background:radial-gradient(ellipse at 65% 48%,#fc775c44,transparent 49%),radial-gradient(ellipse at 28% 78%,#a75eac38,transparent 52%),radial-gradient(ellipse at 84% 76%,#e1525b31,transparent 55%);animation:waterfall-mist 7s ease-in-out infinite alternate}
+@keyframes waterfall-stream{to{background-position:0 260px}}
+@keyframes waterfall-mist{from{transform:translate3d(0,10%,0) scale(1.04);opacity:.48}to{transform:translate3d(-8%,-8%,0) scale(1.19);opacity:.78}}
+@media(max-width:640px){.waterfall-hero .hero-art{object-position:72% 44%}.waterfall-hero .hero-wash{background:linear-gradient(0deg,#130d18 3%,#130d18e8 25%,#130d183b 76%),linear-gradient(90deg,#150d195c,transparent)}.waterfall-motion i:nth-child(1),.waterfall-motion i:nth-child(2){left:24%;right:-15%}}
+@media(prefers-reduced-motion:reduce){.waterfall-motion i{animation:none}}
