@@ -81,3 +81,6 @@
 @keyframes waterfall-mist{from{transform:translate3d(0,10%,0) scale(1.04);opacity:.48}to{transform:translate3d(-8%,-8%,0) scale(1.19);opacity:.78}}
 @media(max-width:640px){.waterfall-hero .hero-art{object-position:72% 44%}.waterfall-hero .hero-wash{background:linear-gradient(0deg,#130d18 3%,#130d18e8 25%,#130d183b 76%),linear-gradient(90deg,#150d195c,transparent)}.waterfall-motion i:nth-child(1),.waterfall-motion i:nth-child(2){left:24%;right:-15%}}
 @media(prefers-reduced-motion:reduce){.waterfall-motion i{animation:none}}
+.waterfall-flow{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;opacity:0;transition:opacity .28s}
+.waterfall-flow.is-playing{opacity:1}
+@media(prefers-reduced-motion:reduce){.waterfall-flow{display:none}}
