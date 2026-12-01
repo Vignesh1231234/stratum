@@ -54,3 +54,18 @@
 @media(max-width:640px){.site-header{grid-template-columns:1fr auto}.site-header nav{display:none}.hero{min-height:610px}.hero .button{padding:12px 13px}.sequence{height:215svh}.scene-camera{perspective-origin:55% 50%}.tunnel{object-position:65% 55%}.scene-shade{background:linear-gradient(90deg,#110b15c0,transparent 100%),linear-gradient(0deg,#100a13c0,transparent 40%)}.portal{inset:22% 9% 20% 25%}.editorial,.materials{grid-template-columns:1fr}.editorial-visual{grid-row:2}.editorial h2,.materials h2{font-size:clamp(47px,11vw,72px)}.materials img,.editorial img{transform:translateY(calc(var(--shift)*22px)) scale(1.09)}}
 @media(max-width:360px){.sound{padding-inline:7px}.brand{font-size:18px}.header-actions{gap:4px}.bag-button{padding-inline:4px}.hero-links .button{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.sequence{height:auto}.scene{height:auto;min-height:550px;position:relative;padding-block:45px 78px}.scene-world,.editorial img,.materials img,#product .product-art{transform:none}.scene-stages{display:grid;gap:28px}.stage{grid-area:auto;opacity:1;visibility:visible;transform:none}.stage h2{font-size:clamp(39px,7vw,65px)}.stage p{margin-top:8px}.portal,.wire-floor{display:none}}
+.tunnel-fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.scene-shade{z-index:0;pointer-events:none;background:linear-gradient(90deg,#0e0911ef,#100a1370 40%,transparent 78%),linear-gradient(0deg,#0e0911b0,transparent 34%)}
+.scene-stages,.scene-skip{z-index:1}
+.sequence{height:305svh}
+.scene-camera{perspective-origin:72% 57%}
+.scene-world{transform:translateZ(calc(var(--travel)*215px)) rotateY(calc(var(--travel)*-6deg))}
+.portal,.wire-floor{display:none}
+.click-burst{display:block;position:fixed;width:0;height:0;pointer-events:none;z-index:40;overflow:visible;isolation:isolate}
+.click-burst::after{content:"";position:absolute;inset:-16px;border:1.5px solid #ffad92;border-radius:50%;box-shadow:0 0 15px #ff624d;animation:click-ring .5s cubic-bezier(.12,.75,.32,1) both}
+.click-burst i{display:block;position:absolute;width:16px;height:2px;border-radius:10px;background:#ffe1cf;box-shadow:0 0 10px #ff624d;transform-origin:left;animation:click-spark .48s ease-out both}
+@keyframes click-ring{from{transform:scale(.2);opacity:.96}to{transform:scale(3.4);opacity:0}}
+@keyframes click-spark{from{transform:rotate(var(--ray)) translateX(5px) scaleX(.95);opacity:.96}to{transform:rotate(var(--ray)) translateX(55px) scaleX(.15);opacity:0}}
+.button:active,.rail-actions button:active,.bag-button:active{transform:scale(.965)}
+@media(max-width:640px){.sequence{height:265svh}.scene-camera{perspective-origin:61% 57%}.scene-shade{background:linear-gradient(90deg,#0e0911cd,#100a1350 56%,transparent),linear-gradient(0deg,#0e0911bc,transparent 50%)}}
+@media(prefers-reduced-motion:reduce){.sequence{height:auto}.scene-world{transform:none}.tunnel-fx,.click-burst{display:none}}
