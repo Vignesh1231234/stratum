@@ -191,15 +191,9 @@ async function requestQuote() {
     const controller = new AbortController();
     quoteRequest = controller;
     try {
-        const apiOrigin = document.querySelector('meta[name="stratum-api-origin"]')?.content;
-        const quoteUrl = apiOrigin ? new URL('/api/v1/quote', apiOrigin).href : './api/v1/quote';
-        const response = await fetch(quoteUrl, {
-            method: 'POST', headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ lines: cart }), signal: controller.signal,
-        });
-        if (!response.ok)
-            throw new Error('Quote unavailable');
-        const quote = await response.json();
+        const {priceQuote} = await import('./quote.js');
+        if (controller.signal.aborted) return;
+        const quote = priceQuote({lines:cart});
         message.textContent = 'Shipping ' + money(quote.shipping) + ' · Estimated total ' + money(quote.total) + '. No payment was taken.';
     }
     catch {
